@@ -1579,6 +1579,48 @@ const products = [
   //MAQUILLAJE SAMY
   //MAQUILLAJE VOGUE
   //maquillaje lula
+  {id:8000,
+  name:"aceite para labios lula tono 1",
+  price:17000,
+  category:"maquillaje",
+  brand:"lula",
+  image:"imagenes/Lula/ACEITE PARA LABIOS LULA TONO 1.png",
+
+  images:[
+    "imagenes/Lula/ACEITE PARA LABIOS LULA TONO 1.png",
+    "imagenes/Lula/ACEITE PARA LABIOS LULA TONO 02.png",
+    "imagenes/Lula/ACEITE PARA LABIOS LULA TONO 3.png",
+    "imagenes/Lula/ACEITE PARA LABIOS LULA TONO 04.png",
+    "imagenes/Lula/ACEITE PARA LABIOS LULA TONO 5.png"
+  ],
+
+  variant:[
+    {
+      name:"tono #1",
+      image:"imagenes/Lula/ACEITE PARA LABIOS LULA TONO 1.png"
+    },
+    {
+      name:"tono #2",
+      image:"imagenes/Lula/ACEITE PARA LABIOS LULA TONO 02.png"
+    },
+    {
+      name:"tono #3",
+      image:"imagenes/Lula/ACEITE PARA LABIOS LULA TONO 3.png"
+    },
+    {
+      name:"tono #4",
+      image:"imagenes/Lula/ACEITE PARA LABIOS LULA TONO 04.png"
+    },
+    {
+      name:"tono #5",
+      image:"imagenes/Lula/ACEITE PARA LABIOS LULA TONO 5.png"
+    }
+  ]
+},
+  {
+    id:8001,
+    name:"polvo desmaquillante"
+  },
   //maquillaje majikal
   {id:9000,
   name:"polvo suelto cuatro tonos",
@@ -2439,22 +2481,14 @@ if (searchToggle && searchInput) {
     });
 
     // BUSCAR MIENTRAS ESCRIBES
-    searchInput.addEventListener("input", () => {
+searchInput.addEventListener("input", () => {
 
-        searchTerm = normalizeSearch(searchInput.value);
+    searchTerm = normalizeSearch(searchInput.value);
 
-        // Busca en todas las categorías y marcas
-        renderProducts("all");
+    // Buscar en todos los productos sin mover la página
+    renderProducts("all");
 
-        if (searchTerm) {
-            document.getElementById("productos")
-                ?.scrollIntoView({
-                    behavior: "smooth",
-                    block: "start"
-                });
-        }
-    });
-}
+});
 
 function openModal(modal) {
   if (!modal) return;
@@ -2920,133 +2954,68 @@ document.addEventListener("keydown", event => {
   }
 });
 
+
 // ==================================================
-// 14. PAGOS CON WOMPI
+// 14. PEDIDOS POR WHATSAPP - DUEVE MAKEUP
 // ==================================================
 
-async function checkout() {
+const WHATSAPP_NUMBER = "573001331701";
+
+function checkout() {
+
   if (cart.length === 0) {
     alert("Tu carrito está vacío.");
     return;
   }
 
-  if (cart.some(item =>
-    !Number.isFinite(Number(item.price)) ||
-    Number(item.price) <= 0
-  )) {
-    alert(
-      "Hay productos sin precio válido en el carrito. Revisa los precios antes de pagar."
+  // Construir el detalle del pedido
+  const orderDetails = cart.map((item, index) => {
+    const subtotal = Number(item.price) * item.quantity;
+
+    return (
+      `${index + 1}. ${item.name}\n` +
+      (item.variant ? `   Variante: ${item.variant}\n` : "") +
+      `   Cantidad: ${item.quantity}\n` +
+      `   Precio: ${moneyCOP(item.price)}\n` +
+      `   Subtotal: ${moneyCOP(subtotal)}`
     );
+  }).join("\n\n");
 
-    return;
-  }
+  // Calcular total
+  const total = cart.reduce((sum, item) => {
+    return sum + Number(item.price) * item.quantity;
+  }, 0);
 
-  if (typeof WidgetCheckout === "undefined") {
-    alert(
-      "No se pudo cargar Wompi. Comprueba tu conexión e inténtalo de nuevo."
-    );
+  // Crear mensaje para WhatsApp
+  const message =
+    `¡Hola! Quiero realizar un pedido en Dueve Makeup.\n\n` +
+    `*DETALLE DE MI PEDIDO*\n\n` +
+    `${orderDetails}\n\n` +
+    `*TOTAL: ${moneyCOP(total)}*\n\n` +
+    `Quedo pendiente de confirmar disponibilidad de los productos y entrega.\n\n` +
+    `Este pedido está sujeto a confirmación de Dueve Makeup.`;
 
-    return;
-  }
+  // Crear enlace de WhatsApp
+  const whatsappURL =
+    `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 
-  if (checkoutInProgress) return;
+  // Abrir WhatsApp
+  window.open(whatsappURL, "_blank", "noopener,noreferrer");
+  
+}
 
-  checkoutInProgress = true;
-
-  if (checkoutButton) {
-    checkoutButton.disabled = true;
-    checkoutButton.textContent = "Preparando pago...";
-  }
-
-  try {
-    const response = await fetch("/api/wompi-signature", {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json"
-      },
-      body: JSON.stringify({
-        items: cart.map(item => ({
-          id: item.id,
-          quantity: item.quantity,
-          variant: item.variant || ""
-        }))
-      })
-    });
-
-    const data = await response.json().catch(() => ({}));
-
-    if (!response.ok) {
-      throw new Error(
-        data.error || "El servidor no pudo preparar el pago."
-      );
-    }
-
-    if (
-      !data.signature ||
-      !data.publicKey ||
-      !data.reference ||
-      !data.amountInCents
-    ) {
-      throw new Error(
-        "La respuesta del servidor está incompleta."
-      );
-    }
-
-    const checkoutWidget = new WidgetCheckout({
-      currency: data.currency,
-      amountInCents: data.amountInCents,
-      reference: data.reference,
-      publicKey: data.publicKey,
-      signature: {
-        integrity: data.signature
-      },
-      redirectUrl: window.location.href
-    });
-
-    checkoutWidget.open(result => {
-      const transaction = result && result.transaction;
-
-      if (
-        transaction &&
-        transaction.status === "APPROVED"
-      ) {
-        alert(
-          "Wompi reportó el pago como aprobado. La confirmación final del pedido debe verificarse en el servidor."
-        );
-
-        cart = [];
-        updateCartUI();
-        closeCartDrawer();
-
-      } else if (transaction && transaction.status) {
-        alert(`Estado del pago: ${transaction.status}.`);
-      }
-    });
-
-  } catch (error) {
-    console.error("Error al iniciar Wompi:", error);
-
-    alert(
-      "Error al iniciar el pago: " +
-      (error?.message || String(error))
-    );
-
-  } finally {
-    checkoutInProgress = false;
-
-    if (checkoutButton) {
-      checkoutButton.disabled = cart.length === 0;
-      checkoutButton.textContent = "Finalizar compra con Wompi";
-    }
-  }
+// Cambiar texto del botón
+if (checkoutButton) {
+  checkoutButton.textContent = "Realizar pedido por WhatsApp";
 }
 
 checkoutButton?.addEventListener("click", checkout);
 
-// Compatibilidad con botones antiguos.
+// Compatibilidad con botones antiguos
 window.checkout = checkout;
 window.addToCart = addToCart;
 window.removeFromCart = removeFromCart;
+
 
 // ==================================================
 // 15. INICIAR TIENDA
