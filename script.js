@@ -2489,6 +2489,7 @@ searchInput.addEventListener("input", () => {
     renderProducts("all");
 
 });
+}
 
 function openModal(modal) {
   if (!modal) return;
