@@ -1580,7 +1580,7 @@ const products = [
   //MAQUILLAJE VOGUE
   //maquillaje lula
   {id:8000,
-  name:"aceite para labios lula tono 1",
+  name:"aceite para labios lula ",
   price:17000,
   category:"maquillaje",
   brand:"lula",
