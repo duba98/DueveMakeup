@@ -239,7 +239,7 @@ const products = [
 {
   id:118,
   name:"borla bloomshell corazon",
-  price:6000,
+  price:13800,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -298,7 +298,7 @@ const products = [
 {
   id:120,
   name:"brillo hidratante",
-  price:0,
+  price:15000,
   category:"maquillaje",
   brand:"bloomshell",
   image:"imagenes/BLOOMSHELL/Brillo hidratante bloom gelee.png"
@@ -306,14 +306,14 @@ const products = [
 {
   id:121,
   name:"brillo labial bloom bombon",
-  price:0,
+  price:17000,
   category:"bloomshell",
   image:"imagenes/BLOOMSHELL/Brillo labial bloom bombon_.jpg"
 },
 {
   id:122,
   name:"brillo labial podwer kiss",
-  price:0,
+  price:15000,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -342,7 +342,7 @@ const products = [
 {
   id:123,
   name:"brillo magico bloom crush",
-  price:0,
+  price:14800,
   category:"maquillaje",
   brand:"bloomshell",
   image:"imagenes/BLOOMSHELL/Brillo mágico bloom crush_.png"
@@ -350,15 +350,15 @@ const products = [
 {
   id:124,
   name:"brillo poket kiss",
-  price:0,
+  price:21500,
   category:"maquillaje",
   brand:"bloomshell",
   image:"imagenes/BLOOMSHELL/BRILLO POKET KISS.jpg"
 },
 {
   id:125,
-  name:"brillo espejo",
-  price:0,
+  name:"bye bye brillo espejo",
+  price:13000,
   category:"maquillaje",
   brand:"bloomshell",
   image:"imagenes/BLOOMSHELL/Bya bya brillo espejo.png"
@@ -366,7 +366,7 @@ const products = [
 {
   id:126,
   name:"cera en barra bloomshell",
-  price:0,
+  price:27000,
   category:"maquillaje",
   brand:"bloomshell",
   image:"imagenes/BLOOMSHELL/Cera en barra Bloomshell_.png"
@@ -374,7 +374,7 @@ const products = [
 {
   id:127,
   name:"cinta levanta bustos",
-  price:0,
+  price:12000,
   category:"maquillaje",
   brand:"bloomshell",
   image:"imagenes/BLOOMSHELL/Cinta levanta busto Bloomshell_.png"
@@ -382,7 +382,7 @@ const products = [
 {
   id:128,
   name:"contorno en barra",
-  price:0,
+  price:27000,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -412,7 +412,7 @@ const products = [
 {
   id:129,
   name:"crema bloom",
-  price:0,
+  price:55500,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -437,7 +437,7 @@ const products = [
 {
   id:130,
   name:"contorno duo",
-  price:0,
+  price:27750,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -462,7 +462,7 @@ const products = [
 {
   id:131,
   name:"estuche bloomshell",
-  price:0,
+  price:17250,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -471,7 +471,7 @@ const products = [
 {
   id:132,
   name:"fijador bloomshell",
-  price:0,
+  price:39000,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -484,11 +484,11 @@ const products = [
 
   variants:[
     { 
-      name: "fijador 120ml",
+      name: "fijador 120ml $39.000",
       image: "imagenes/BLOOMSHELL/FIJADOR BLOOM 120ml.png"
     },
     {
-      name: "fijador mini",
+      name: "fijador mini $28.000",
       image: "imagenes/BLOOMSHELL/FIJADOR BLOOM FIX MINI 46ml.jpg"
     }
   ]
