@@ -239,7 +239,7 @@ const products = [
 {
   id:118,
   name:"borla bloomshell corazon",
-  price:13800,
+  price:6000,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -2605,6 +2605,7 @@ document.querySelectorAll(".brand-btn").forEach(button => {
 // ==================================================
 
 
+
 function openProductModal(productId) {
   const product = products.find(
     item => item.id === Number(productId)
@@ -2619,7 +2620,6 @@ function openProductModal(productId) {
   $("#detailProductPrice").textContent = moneyCOP(product.price);
   $("#detailQuantity").value = 1;
 
-  // Cargar galería de imágenes.
   renderProductGallery(product);
 
   const variantsContainer = $("#detailVariants");
@@ -2631,26 +2631,41 @@ function openProductModal(productId) {
     variantsContainer.appendChild(label);
 
     product.variants.forEach(variant => {
-
-      // Compatibilidad con variantes antiguas y nuevas.
       const variantName =
         typeof variant === "string"
           ? variant
           : variant.name || variant.label || "";
 
+      const hasVariantPrice =
+        typeof variant === "object" &&
+        Object.prototype.hasOwnProperty.call(variant, "price");
+
+      const variantPrice = hasVariantPrice
+        ? Number(variant.price)
+        : Number(product.price);
+
       const button = document.createElement("button");
 
       button.type = "button";
       button.className = "variant-option";
-      button.textContent = variantName;
+
+      button.textContent =
+        Number.isFinite(variantPrice) && variantPrice > 0
+          ? `${variantName} - ${moneyCOP(variantPrice)}`
+          : variantName;
+
       button.setAttribute("aria-pressed", "false");
 
       button.addEventListener("click", () => {
-
-        // Guardar solamente el nombre de la variante.
         selectedDetailVariant = variantName;
 
-        // Cambiar imagen si la variante tiene una imagen propia.
+        // Actualizar precio de la variante.
+        $("#detailProductPrice").textContent =
+          Number.isFinite(variantPrice)
+            ? moneyCOP(variantPrice)
+            : "Precio no disponible";
+
+        // Actualizar imagen de la variante.
         if (typeof variant === "object" && variant.image) {
           const mainImage = $("#detailProductImage");
 
@@ -2659,7 +2674,6 @@ function openProductModal(productId) {
             mainImage.alt = `${product.name} - ${variantName}`;
           }
 
-          // Actualizar selección de miniaturas, si existen.
           const thumbnails = $("#detailImageThumbnails");
 
           if (thumbnails) {
@@ -2673,7 +2687,7 @@ function openProductModal(productId) {
           }
         }
 
-        // Marcar botón seleccionado.
+        // Marcar variante seleccionada.
         variantsContainer.querySelectorAll(".variant-option")
           .forEach(option => {
             const selected = option === button;
@@ -2693,6 +2707,7 @@ function openProductModal(productId) {
   productModal.classList.add("active");
   productModal.setAttribute("aria-hidden", "false");
 }
+
 
 
 function closeProductModal() {
@@ -2743,6 +2758,7 @@ $("#detailAddButton").addEventListener("click", () => {
 // 10. CARRITO: AÑADIR PRODUCTOS
 // ==================================================
 
+
 function addToCart(productId, variant = "", quantity = 1) {
   const product = products.find(
     item => item.id === Number(productId)
@@ -2755,14 +2771,32 @@ function addToCart(productId, variant = "", quantity = 1) {
     return false;
   }
 
-  if (
-    !Number.isFinite(Number(product.price)) ||
-    Number(product.price) <= 0
-  ) {
-    alert(
-      "Este producto todavía no tiene un precio válido. Actualiza su precio antes de comprarlo."
+  // Buscar la variante seleccionada.
+  const selectedVariant = product.variants?.find(item => {
+    const name = typeof item === "string"
+      ? item
+      : item.name || item.label || "";
+
+    return name === variant;
+  });
+
+  // Determinar el precio correcto.
+  const hasVariantPrice =
+    selectedVariant &&
+    typeof selectedVariant === "object" &&
+    Object.prototype.hasOwnProperty.call(
+      selectedVariant,
+      "price"
     );
 
+  const finalPrice = hasVariantPrice
+    ? Number(selectedVariant.price)
+    : Number(product.price);
+
+  if (!Number.isFinite(finalPrice) || finalPrice <= 0) {
+    alert(
+      "Esta variante todavía no tiene un precio válido. Revisa su precio en el catálogo."
+    );
     return false;
   }
 
@@ -2782,6 +2816,7 @@ function addToCart(productId, variant = "", quantity = 1) {
   } else {
     cart.push({
       ...product,
+      price: finalPrice,
       variant,
       cartKey,
       quantity
