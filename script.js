@@ -263,7 +263,7 @@ const products = [
     },
     {
       name:"borlas x7",
-      13800,
+      price:13800,
       image:"imagenes/BLOOMSHELL/Kit borla Bloomshell x7.png"
     }
   ]
