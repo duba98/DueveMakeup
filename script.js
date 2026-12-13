@@ -77,14 +77,14 @@ const products = [
     brand: "bloomshell",
     image: "imagenes/BLOOMSHELL/Beauty blender xl_.png"
   },
-  //{
-    //id: 103,
-    //name: "Rubor Bloomshell",
-    //price: 0,
-    //category: "maquillaje",
-    //brand: "bloomshell",
-    //image: "imagenes/BLOOMSHELL/Archivo_080.png"
-  //},
+  {
+    id: 103,
+    name: "lip balm latte",
+    price: 17900,
+    category: "maquillaje",
+    brand: "bloomshell",
+  image: "imagenes/BLOOMSHELL/Lip balm bloom latte.png"
+  },
 {
   id:104,
   name:"base cushion",
@@ -92,7 +92,7 @@ const products = [
   category: "maquillaje",
   brand: "bloomshell",
   image: "imagenes/BLOOMSHELL/Base cushion %23%E2%80%942-3-4-5-6-7-8.png",
-  variants: ["#1", "#2", "#3", "#4", "#5", "#6", "#7", "#8"]
+  variants: ["tono #1", "tono #2", "tono #3", "tono #4", "tono #5", "tono #6", "tono #7", "tono #8"]
 },
 {id:105,
   name:"bloom bronzer iluminoso 2 en 1 #2",
@@ -503,7 +503,7 @@ const products = [
 {
   id:133,
   name:"fijador hidratante",
-  price:0,
+  price:25950,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -512,7 +512,7 @@ const products = [
 {
   id:134,
   name:"iluminador bloomshell",
-  price:0,
+  price:30000,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -542,7 +542,7 @@ const products = [
 {
   id:135,
   name:"iluminador crema",
-  price:0,
+  price:33750,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -551,7 +551,7 @@ const products = [
 {
   id:136,
   name:"kit mini favorito x6",
-  price:0,
+  price:23850,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -560,7 +560,7 @@ const products = [
 {
   id:137,
   name:"kit mini infaltable x6",
-  price:0,
+  price:23850,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -569,7 +569,7 @@ const products = [
 {
   id:138,
   name:"laminador de cejas",
-  price:0,
+  price:17200,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -583,10 +583,12 @@ const products = [
   variants:[
     {
       name:"laminador de cejas xl",
+      price:24000,
       image:"imagenes/BLOOMSHELL/LAMINADOR DE CEJAS XL.jpg"
     },
     {
       name:"laminador de cejas",
+      price:17200,
       image:"imagenes/BLOOMSHELL/Laminador de cejas_.jpg"
     }
   ]
@@ -594,7 +596,7 @@ const products = [
 {
   id:139,
   name:"lapiz delineador",
-  price:0,
+  price:8700,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -624,7 +626,7 @@ const products = [
 {
   id:140,
   name:"lapiz para ojos negro",
-  price:0,
+  price:7000,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -639,7 +641,7 @@ const products = [
 {
   id:141,
   name:"limpiador bloom",
-  price:0,
+  price:38700,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -647,15 +649,14 @@ const products = [
 },
 {
   id:142,
-  name:"lip balm ",
-  price:0,
+  name:"lip balm bloom sparkle",
+  price:14850,
   category:"maquillaje",
   brand:"bloomshell",
 
-  image:"imagenes/BLOOMSHELL/Lip balm bloom latte.png",
+  image:"imagenes/BLOOMSHELL/Lip balm bloom sparkle kiss %231.png",
 
   images:[
-    "imagenes/BLOOMSHELL/Lip balm bloom latte.png",
     "imagenes/BLOOMSHELL/Lip balm bloom sparkle kiss %231.png",
     "imagenes/BLOOMSHELL/Lip balm bloom sparkle kiss %232.png",
     "imagenes/BLOOMSHELL/Lip balm sparkle kiss %233.png",
@@ -663,10 +664,6 @@ const products = [
   ],
 
   variants:[
-    {
-      name:"bloom latte",
-      image:"imagenes/BLOOMSHELL/Lip balm bloom latte.png"
-    },
     {
       name:"bloom sparkle #1",
       image:"imagenes/BLOOMSHELL/Lip balm bloom sparkle kiss %231.png"
@@ -688,7 +685,7 @@ const products = [
 {
   id:143,
   name:"lip bloom coco",
-  price:0,
+  price:12900,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -697,7 +694,7 @@ const products = [
 {
   id:144,
   name:"lip gloss fusion",
-  price:0,
+  price:14800,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -706,7 +703,7 @@ const products = [
 {
   id:145,
   name:"lip oil",
-  price:0,
+  price:14500,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -736,7 +733,7 @@ const products = [
 {
   id:146,
   name:"llaveros bloomshell",
-  price:0,
+  price:19500,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -754,26 +751,32 @@ const products = [
   variants:[
     {
       name:"latte kiss",
+      price:19500,
       image:"imagenes/BLOOMSHELL/LLAVERO BLOOM LATTE KISS.jpg"
     },
     {
       name:"lush petan",
+      price:15900,
       image:"imagenes/BLOOMSHELL/Llavero bloom lush petan_.png"
     },
     {
       name:"mimosa mini",
+      price:26000,
       image:"imagenes/BLOOMSHELL/Llavero dúo mimosa+mini.png"
     },
     {
       name:"duo nude",
+      price:26000,
       image:"imagenes/BLOOMSHELL/Llavero dúo nude.jpg"
     },
     {
       name:"duo shell tint + mini mimosa",
+      price:26000,
       image:"imagenes/BLOOMSHELL/Llavero dúo shell tint+mini mimosa_.jpg"
     },
     {
       name:"llavero espejo bloom mimosa",
+      price:28500,
       image:"imagenes/BLOOMSHELL/Llavero+espejo flor mimosa.jpg"
     }
   ]
@@ -783,7 +786,7 @@ const products = [
 {
   id:200,
   name:"paleta bloom luxury",
-  price:0,
+  price:47000,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -818,7 +821,7 @@ const products = [
 {
   id:201,
   name:"paleta bloom nude",
-  price:0,
+  price:41000,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -843,7 +846,7 @@ const products = [
 {
   id:202,
   name:"paleta bloom vibes",
-  price:0,
+  price:41000,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -868,7 +871,7 @@ const products = [
 {
   id:203,
   name:"paleta de rubores dolce bouquet",
-  price:0,
+  price:37500,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -877,7 +880,7 @@ const products = [
 {
   id:204,
   name:"paleta kiss love",
-  price:0,
+  price:17900,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -886,7 +889,7 @@ const products = [
 {
   id:205,
   name:"papel de arroz beautiful face",
-  price:0,
+  price:6000,
   category:"maquillaje",
   brand:"bloomshell",
   
@@ -895,7 +898,7 @@ const products = [
 {
   id:206,
   name:"papel matificante con polvo suelto",
-  price:0,
+  price:20850,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -920,7 +923,7 @@ const products = [
 {
   id:207,
   name:"parches bye bye",
-  price:0,
+  price:10500,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -929,7 +932,7 @@ const products = [
 {
   id:208,
   name:"parches faciales x24",
-  price:0,
+  price:10200,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -938,7 +941,7 @@ const products = [
 {
   id:209,
   name:"pestañina coofe bloomshell",
-  price:0,
+  price:26700,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -947,7 +950,7 @@ const products = [
 {
   id:210,
   name:"pestañina lash resistente",
-  price:0,
+  price:26850,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -956,7 +959,7 @@ const products = [
 {
   id:211,
   name:"polvo 2 en 1 bloom pequeño",
-  price:0,
+  price:33000,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -986,7 +989,7 @@ const products = [
 {
   id:212,
   name:"polvo compacto fusion",
-  price:0,
+  price:30700,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -995,7 +998,7 @@ const products = [
 {
   id:213,
   name:"polvo compacto soft",
-  price:0,
+  price:30700,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -1050,7 +1053,7 @@ const products = [
 {
   id:214,
   name:"polvo suelto 4 en 1",
-  price:0,
+  price:38000,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -1059,7 +1062,7 @@ const products = [
 {
   id:215,
   name:"polvo suelto banana grande",
-  price:0,
+  price:36750,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -1068,7 +1071,7 @@ const products = [
 {
   id:216,
   name:"polvo suelto mini 4 en 1",
-  price:0,
+  price:30000,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -1077,7 +1080,7 @@ const products = [
 {
   id:217,
   name:"polvo mini bloomshell traslucido",
-  price:0,
+  price:29500,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -1086,7 +1089,7 @@ const products = [
 {
   id:218,
   name:"polvo suelto mini iluminous banana",
-  price:0,
+  price:28500,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -1095,7 +1098,7 @@ const products = [
 {
   id:219,
   name:"polvo suelto traslucido grande",
-  price:0,
+  price:36800,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -1104,7 +1107,7 @@ const products = [
 {
   id:220,
   name:"primer bloom poros invisible",
-  price:0,
+  price:17700,
   category:"maquillaje:",
   brand:"bloomshell",
 
@@ -1113,7 +1116,7 @@ const products = [
 {
   id:221,
   name:"primer bloom puff",
-  price:0,
+  price:17700,
   category:"maquillaje",
   brand:"bloomshell",
 
