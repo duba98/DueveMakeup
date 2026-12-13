@@ -252,15 +252,18 @@ const products = [
 
   variants: [
     {
-      name:"borla X1 $6000",
+      name:"borla X1",
+      price:6000,
       image:"imagenes/BLOOMSHELL/Borla Bloomshell corazón_.png"
     },
     {
-      name:"borlas X3 $11500",
+      name:"borlas X3",
+      price:11500,
       image:"imagenes/BLOOMSHELL/Borlas x3 Bloomshell_.png"
     },
     {
-      name:"borlas x7 $13800",
+      name:"borlas x7",
+      13800,
       image:"imagenes/BLOOMSHELL/Kit borla Bloomshell x7.png"
     }
   ]
@@ -451,10 +454,12 @@ const products = [
   variants:[
     {
       name:"deep",
+      price:27750,
       image:"imagenes//BLOOMSHELL/Dúo contorno Bloomshell deep_.png"
     },
     {
       name:"toasted",
+      price:27750,
       image:"imagenes/BLOOMSHELL/Dúo contorno Bloomshell toasted_.png"
     }
   ]
@@ -484,11 +489,13 @@ const products = [
 
   variants:[
     { 
-      name: "fijador 120ml $39.000",
+      name: "fijador 120ml",
+      price:39000,
       image: "imagenes/BLOOMSHELL/FIJADOR BLOOM 120ml.png"
     },
     {
-      name: "fijador mini $28.000",
+      name: "fijador mini",
+      price:28000,
       image: "imagenes/BLOOMSHELL/FIJADOR BLOOM FIX MINI 46ml.jpg"
     }
   ]
