@@ -13,22 +13,30 @@ const products = [
   // MAQUILLAJE - ATENEA
   {
     id: 1,
-    name: "Base Líquida Atenea",
-    price: 1500,
+    name: "Base Líquida Atenea 60 ML",
+    price: 55000,
+    category: "maquillaje",
+    brand: "atenea",
+    image: "imagenes/atenea/BASE LIQUIDA CREAM ATENEA 1ST X 30 ml.png"
+  },
+   {
+    id: 2,
+    name: "Base Líquida Atenea 30 ML",
+    price:45000,
     category: "maquillaje",
     brand: "atenea",
     image: "imagenes/atenea/BASE LIQUIDA CREAM ATENEA 1ST X 30 ml.png"
   },
   {
-    id: 2,
+    id: 3,
     name: "Fijador de Cejas",
-    price: 1000,
+    price: 21000,
     category: "maquillaje",
     brand: "atenea",
     image: "imagenes/atenea/GEL FIJADOR DE CEJAS.png"
   },
   {
-    id: 3,
+    id: 4,
     name: "Iluminador Atenea Sublime",
     price: 32000,
     category: "maquillaje",
@@ -36,17 +44,17 @@ const products = [
     image: "imagenes/atenea/ILUMINADOR ATENEA SUBLIME.png"
   },
   {
-    id: 4,
+    id: 5,
     name: "Polvo Suelto",
-    price: 0,
+    price: 75000,
     category: "maquillaje",
     brand: "atenea",
     image: "imagenes/atenea/POLVO SUELTO ATENEA TRASLUCIDO 1ST SCENE X 35 g.png"
   },
   {
-    id: 5,
+    id: 6,
     name: "Rubor Dúo Atenea Pink Crush",
-    price: 0,
+    price: 47000,
     category: "maquillaje",
     brand: "atenea",
     image: "imagenes/atenea/RUBOR DUO ATENEA PINK CRUSH.png"
@@ -56,7 +64,7 @@ const products = [
   {
     id: 101,
     name: "Bálsamo de labios Bloom Honey",
-    price: 0,
+    price: 16900,
     category: "maquillaje",
     brand: "bloomshell",
     image: "imagenes/BLOOMSHELL/Bálsamo de labios bloom honey_.png"
@@ -64,23 +72,23 @@ const products = [
   {
     id: 102,
     name: "Beauty Blender",
-    price: 0,
+    price: 9900,
     category: "maquillaje",
     brand: "bloomshell",
     image: "imagenes/BLOOMSHELL/Beauty blender xl_.png"
   },
-  {
-    id: 103,
-    name: "Rubor Bloomshell",
-    price: 0,
-    category: "maquillaje",
-    brand: "bloomshell",
-    image: "imagenes/BLOOMSHELL/Archivo_080.png"
-  },
+  //{
+    //id: 103,
+    //name: "Rubor Bloomshell",
+    //price: 0,
+    //category: "maquillaje",
+    //brand: "bloomshell",
+    //image: "imagenes/BLOOMSHELL/Archivo_080.png"
+  //},
 {
   id:104,
   name:"base cushion",
-  price: 0,
+  price: 33450,
   category: "maquillaje",
   brand: "bloomshell",
   image: "imagenes/BLOOMSHELL/Base cushion %23%E2%80%942-3-4-5-6-7-8.png",
@@ -88,7 +96,7 @@ const products = [
 },
 {id:105,
   name:"bloom bronzer iluminoso 2 en 1 #2",
-  price:0,
+  price:27900,
   category: "maquillaje",
   brand: "bloomshell",
   image: "imagenes/BLOOMSHELL/Bloom bronzer luminoso 2 en 1 %2302.png"
@@ -96,7 +104,7 @@ const products = [
 {
   id:106,
   name:"bloom bronzer matte 2 en 1 #2",
-  price:0,
+  price:27900,
   category: "maquillaje",
   brand:"bloomshell",
   image:"imagenes/BLOOMSHELL/Bloom bronzer matte 2 en 1 %232.png"
@@ -104,7 +112,7 @@ const products = [
 {
   id:107,
   name:"bloom duo perfect",
-  price:0,
+  price:23250,
   category:"maquillaje",
   brand:"bloomshell",
   image:"imagenes/BLOOMSHELL/Bloom dúo perfect.png"
@@ -112,7 +120,7 @@ const products = [
 {
   id:108,
   name:"Bloom dulce duo tint",
-  price:0,
+  price:19500,
   category:"maquillaje",
   brand:"bloonshell",
   image:"imagenes/BLOOMSHELL/Bloom dulce duo tint_.png"
@@ -120,7 +128,7 @@ const products = [
 {
   id:109,
   name:"Bloom esplendor tono 1",
-  price:0,
+  price:16900,
   category:"maquillaje",
   brand:"bloomshell",
   image:"imagenes/BLOOMSHELL/Bloom esplendor tono 1.png"
@@ -160,7 +168,7 @@ const products = [
 {
   id:111,
   name:"bloom hydra 2 en 1",
-  price:0,
+  price:16000,
   category:"maquillaje",
   brand:"bloomshell",
   image:"imagenes/BLOOMSHELL/Bloom hydra 2 en 1 %231-2-3-4.png",
@@ -169,7 +177,7 @@ const products = [
 {
   id:112,
   name:"bloom jelly fusion",
-  price:0,
+  price:30000,
   category:"maquillaje",
   brand:"bloomshell",
   image:"imagenes/BLOOMSHELL/Bloom jelly fusión.png"
@@ -199,7 +207,7 @@ const products = [
 {
   id:114,
   name:"BLOOM OIL CONTROl",
-  price:0,
+  price:24200,
   category:"maquillaje",
   brand:"bloomshell",
   image:"imagenes/BLOOMSHELL/BLOOM OIL CONTROl.jpg",
@@ -207,15 +215,15 @@ const products = [
 {
   id:115,
   name:"bloom oil stop",
-  price:0,
+  price:19500,
   category:"maquillaje",
   brand:"bloomshell",
   image:"imagenes/BLOOMSHELL/Bloom oil stop_.png"
 },
 {
   id:116,
-  name:"brocha de bloomshell",
-  price:0,
+  name:"bloom brocha perfect para ojos doble bloomshell",
+  price:14000,
   category:"maquillaje",
   brand:"bloomshell",
   image:"imagenes/BLOOMSHELL/Bloom pincel perfect_.png"
@@ -230,8 +238,8 @@ const products = [
 },
 {
   id:118,
-  name:"borla bloomshell corazon ",
-  price:0,
+  name:"borla bloomshell corazon",
+  price:6000,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -244,15 +252,15 @@ const products = [
 
   variants: [
     {
-      name:"borla X1",
+      name:"borla X1 $6000",
       image:"imagenes/BLOOMSHELL/Borla Bloomshell corazón_.png"
     },
     {
-      name:"borlas X3",
+      name:"borlas X3 $11500",
       image:"imagenes/BLOOMSHELL/Borlas x3 Bloomshell_.png"
     },
     {
-      name:"borlas x7",
+      name:"borlas x7 $13800",
       image:"imagenes/BLOOMSHELL/Kit borla Bloomshell x7.png"
     }
   ]
@@ -1279,8 +1287,8 @@ const products = [
 },
 {
   id:229,
-  name:"rubor matte shell",
-  price:0,
+  name:"rubor matte shell blush baby",
+  price:16800,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -1288,17 +1296,22 @@ const products = [
 
   images:[
     "imagenes/bloomshell%232/Rubor matte shell blush baby %235_.png",
-    "imagenes/bloomshell%232/Rubor matte shell terracota %236.png"
+    "imagenes/bloomshell%232/Rubor matte shell terracota %236.png",
+    "imagenes/BLOOMSHELL/Archivo_080.png"
   ],
 
   variants:[
     {
-      name:"shell #5",
+      name:"tono blush baby",
       image:"imagenes/bloomshell%232/Rubor matte shell blush baby %235_.png"
     },
     {
-      name:"shell #6",
+      name:"tono terracota",
       image:"imagenes/bloomshell%232/Rubor matte shell terracota %236.png"
+    },
+    {
+      name:"tono dolce pink",
+      image:"imagenes/BLOOMSHELL/Archivo_080.png"
     }
   ]
 },
