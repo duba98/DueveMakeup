@@ -1640,10 +1640,10 @@ const products = [
     }
   ]
 },
-  {
-    id:8001,
-    name:"polvo desmaquillante"
-  },
+  //{
+    //id:8001,
+    //name:"polvo desmaquillante"
+  //},
   //maquillaje majikal
   {id:9000,
   name:"polvo suelto cuatro tonos",
