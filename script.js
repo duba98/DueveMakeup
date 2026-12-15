@@ -1125,7 +1125,7 @@ const products = [
 {
   id:222,
   name:"primer bloom pumplig",
-  price:0,
+  price:19500,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -1134,7 +1134,7 @@ const products = [
 {
   id:223,
   name:"primer en crema bloom pink",
-  price:0,
+  price:24300,
   category:"maquillaje",
   brand:"bloomshell",
   
@@ -1159,7 +1159,7 @@ const products = [
 {
   id:224,
   name:"rubor bloom touch",
-  price:0,
+  price:17900,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -1184,7 +1184,7 @@ const products = [
 {
   id:225,
   name:"rubor en barra blosson",
-  price:0,
+  price:28500,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -1219,7 +1219,7 @@ const products = [
 {
   id:226,
   name:"rubor liquido bloom floral",
-  price:0,
+  price:22000,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -1259,7 +1259,7 @@ const products = [
 {
   id:227,
   name:"rubor liquido magico",
-  price:0,
+  price:14100,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -1268,7 +1268,7 @@ const products = [
 {
   id:228,
   name:"rubor iluminoso shell",
-  price:0,
+  price:16800,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -1328,6 +1328,7 @@ const products = [
 {
   id:230,
   name:"rubor trio bloom",
+  price:36700,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -1387,7 +1388,7 @@ const products = [
 {
   id:231,
   name:"serum bloom balance",
-  price:0,
+  price:50600,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -1396,7 +1397,7 @@ const products = [
 {
   id:232,
   name:"serum reparador de labios",
-  price:0,
+  price:14300,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -1405,7 +1406,7 @@ const products = [
 {
   id:233,
   name:"Shimmer blooming glow",
-  price:0,
+  price:21000,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -1414,7 +1415,7 @@ const products = [
  {
   id:234,
   name:"sombra bloom seductor",
-  price:0,
+  price:14900,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -1444,7 +1445,7 @@ const products = [
  {
   id:235,
   name:"sombra individual matte bloomshell",
-  price:0,
+  price:12000,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -1479,7 +1480,7 @@ const products = [
  {
   id:236,
   name:"tinta de labios bloom bow",
-  price:0,
+  price:14900,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -1488,7 +1489,7 @@ const products = [
  {
   id:237,
   name:"tonico bloom",
-  price:0,
+  price:53900,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -1497,7 +1498,7 @@ const products = [
  {
   id:238,
   name:"voluminizador bloomshell",
-  price:0,
+  price:14300,
   category:"maquillaje",
   brand:"bloomshell",
 
@@ -1590,14 +1591,14 @@ const products = [
   //MAQUILLAJE NAILEN
   //MAQUILLAJE RAQUEL
   //MQUILLAJE RUBIROSE
-  {
-    id:4000,
-    name:"labial matte",
-    price:0,
-    category:"maquillaje",
-    brand: "ruby-rose",
-    image: "imagenes/RUBY ROSE/labial-matte.png"
-  },
+  //{
+    //id:4000,
+    //name:"labial matte",
+    //price:,
+    //category:"maquillaje",
+    //brand: "ruby-rose",
+    //image: "imagenes/RUBY ROSE/labial-matte.png"
+  //},
   //MAQUILLAJE SAGUI
   //MAQUILLAJE SAMY
   //MAQUILLAJE VOGUE
