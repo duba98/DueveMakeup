@@ -1684,7 +1684,7 @@ const products = [
   {
     id: 40000,
     name: "keratina ritual botanico 120ml",
-    price: 0,
+    price: 40500,
     category: "capilar",
     brand: "ritual botanico",
     image: "imagenes/Ritual Botánico/KERATINA RITUAL BOTANICO X 120 ml.jpg"
@@ -1692,7 +1692,7 @@ const products = [
   {
     id:40001,
     name:"keratina ritual botanico 250ml",
-    price:0,
+    price:67800,
     category:"capilar",
     brand:"ritual botanico",
     image:"imagenes/Ritual Botánico/KERATINA RITUAL BOTANICO X 250 ml.jpg"
@@ -1700,7 +1700,7 @@ const products = [
   {
     id:40002,
     name:"keratina ritual botanico 1000ml",
-    price:0,
+    price:150000,
     category:"capilar",
     brand:"ritual botanico",
     image:"imagenes/Ritual Botánico/KERATINA RITUAL BOTANICO X 1000 ml.jpg"
@@ -1708,7 +1708,7 @@ const products = [
   {
     id:40003,
     name:"mantequilla corporal ritual botanico",
-    price:0,
+    price:34500,
     category:"capilar",
     brand:"ritual botanico",
     image:"imagenes/Ritual Botánico/MANTEQUILLA CORPORAL RITUAL BOTANICO X 240 ml.png"
@@ -1716,7 +1716,7 @@ const products = [
   {
     id:40004,
     name:"mascarilla bomba ritual botanico",
-    price:0,
+    price:42000,
     category:"capilar",
     brand:"ritual botanico",
     image:"imagenes/Ritual Botánico/MASCARILLA BOMBA RITUAL BOTANICO X 400 ML.jpg"
@@ -1724,7 +1724,7 @@ const products = [
   {
     id:40005,
     name:"shampoo ritual botanico romero y eucalipto 400ml",
-    price:0,
+    price:40000,
     category:"capilar",
     brand:"ritual botanico",
     image:"imagenes/Ritual Botánico/SH RITUAL BOTANICO ROMERO Y EUCALIPTO X 400 ml.jpg"
@@ -1732,7 +1732,7 @@ const products = [
   {
     id:40006,
     name:"shampoo ritual botanico jalea real 400ml",
-    price:0,
+    price:40000,
     category:"capilar",
     brand:"ritual botanico",
     image:"imagenes/Ritual Botánico/SH RITUAL BOTANICO X 400 ml - JALEA REAL.jpg"
@@ -1740,7 +1740,7 @@ const products = [
   {
     id:40007,
     name:"shampoo ritual botanico aji control caida 400ml",
-    price:0,
+    price:40000,
     category:"capilar",
     brand:"ritual botanico",
     image:"imagenes/Ritual Botánico/SHAMPOO RITUAL BOTANICO AJI CONTROL CAIDA.jpg"
@@ -1748,7 +1748,7 @@ const products = [
   {
     id:40008,
     name:"shampoo ritual botanico cebolla y argan 400ml",
-    price:0,
+    price:40000,
     category:"capilar",
     brand:"ritual botanico",
     image:"imagenes/Ritual Botánico/SHAMPOO RITUAL BOTANICO CEBOLLA Y ARGAN X 400 ML.jpg"
@@ -1756,7 +1756,7 @@ const products = [
   {
     id:40009,
     name:"termoprotector ritual botanico 120ml rosado",
-    price:0,
+    price:27000,
     category:"capilar",
     brand:"ritual botanico",
     image:"imagenes/Ritual Botánico/TERMOPROTECTOR RITUAL BOTANICO X 120 ML - ROSADO.jpg"
@@ -1764,7 +1764,7 @@ const products = [
   {
     id:40010,
     name:"termoprotector ritual botanico 120ml azul",
-    price:0,
+    price:27000,
     category:"capilar",
     brand:"ritual botanico",
     image:"imagenes/Ritual Botánico/TERMOPROTECTOR RITUAL BOTANICO X 120 ML AZUL.jpg"
@@ -1772,7 +1772,7 @@ const products = [
   {
     id:40011,
     name:"tratamiento intensivo plex ritual botanico 400ml",
-    price:0,
+    price:40000,
     category:"capilar",
     brand:"ritual botanico",
     image:"imagenes/Ritual Botánico/TRATAMIENTO INTENSIVO PLEX RITUAL BOTANICO X 400 ML.jpg"
@@ -1780,7 +1780,7 @@ const products = [
   {
     id:40012,
     name:"tratamiento ritual botanico jalea real 400ml",
-    price:0,
+    price:42000,
     category:"capilar",
     brand:"ritual botanico",
     image:"imagenes/Ritual Botánico/TRATAMIENTO RITUAL BOTANICO X 400 ml - JALEA REAL.jpg"
@@ -1843,7 +1843,7 @@ const products = [
   {
     id: 200000,
     name: "acondicionador salome azul 400ml",
-    price: 0,
+    price: 37000,
     category: "capilar",
     brand: "maria salome",
 
@@ -1852,7 +1852,7 @@ const products = [
   {
     id:200001,
     name:"acondicionador salome keratina 400ml",
-    price:0,
+    price:40000,
     category:"capilar",
     brand:"maria salome",
 
@@ -1861,7 +1861,7 @@ const products = [
   {
     id:200002,
     name:"crema de peinar salome 350ml",
-    price:0,
+    price:30000,
     category:"capilar",
     brand:"maria salome",
 
@@ -1870,7 +1870,7 @@ const products = [
  {
     id:200003,
     name:"shampoo azul 400ml + 200ml",
-    price:0,
+    price:32000,
     category:"capilar",
     brand:"maria salome",
     image:"imagenes/Mar%C3%ADa%20Salom%C3%A9/SHAMPOO%20SALOME%20AZUL%20X%20400%20%2B%20200.png"
@@ -1878,7 +1878,7 @@ const products = [
   {
     id:200004,
     name:"shampoo salome keratina x 400 ml",
-    price:0,
+    price:37500,
     category:"capilar",
     brand:"maria salome",
 
@@ -1887,7 +1887,7 @@ const products = [
   {
     id:200005,
     name:"shampoo salome x 400ml accion diaria",
-    price:0,
+    price:42000,
     category:"capilar",
     brand:"maria salome",
 
@@ -1896,7 +1896,7 @@ const products = [
   {
     id:200006,
     name:"shampoo salome x 400ml anticaida",
-    price:0,
+    price:42000,
     category:"capilar",
     brand:"maria salome",
 
@@ -1905,7 +1905,7 @@ const products = [
   {
     id:200007,
     name:"shampoo salome x 400ml control caspa",
-    price:0,
+    price:37000,
     category:"capilar",
     brand:"maria salome",
 
@@ -1914,7 +1914,7 @@ const products = [
   {
     id:200008,
     name:"shampoo salome x400ml hombres 2 en 1",
-    price:0,
+    price:37000,
     category:"capilar",
     brand:"maria salome",
 
@@ -1923,7 +1923,7 @@ const products = [
   {
     id:200009,
     name:"shampoo salome x400ml sensitive",
-    price:0,
+    price:37000,
     category:"capilar",
     brand:"maria salome",
 
@@ -1932,7 +1932,7 @@ const products = [
   {
     id:200010,
     name:"tonico salome locion x 320ml",
-    price:0,
+    price:38800,
     category:"capilar",
     brand:"maria salome",
 
@@ -1970,10 +1970,21 @@ const products = [
   {
     id:700000,
     name:"acondicionador ganier de aguacate 300ml",
-    price:0,
+    price:41000,
     category:"capilar",
     brand:"ganier",
     image:"imagenes/Garnier/ACONDICIONADOR GARNIER FRUCTIS AGUACATE X 300 ml.png"
+  },
+  {
+    id:700001,
+    name:"ACONDICIONADOR GARNIER FRUCTIS COCO X 300 ml",
+    price:41000,
+    category:"capilar",
+    brand:"ganier",
+    image:"imagenes/Garnier/ACONDICIONADOR GARNIER FRUCTIS COCO X 300 ml.png"
+  },
+  {
+    id:7000
   },
 
 
@@ -1981,10 +1992,34 @@ const products = [
   {
     id: 800000,
     name: "Asad Lattafa",
-    price: 0,
+    price: 280000,
     category: "lociones",
     brand: "hombre",
     image: "imagenes/locionhombre/asad-lattafa.png"
+  },
+  {
+    id:800001,
+    name:"bestia negra nui club",
+    price:290000,
+    category:"lociones",
+    brand: "hombre",
+    image:"imagenes/Lociones caballero/bestia negra.jpg"
+  },
+  {
+    id:800002,
+    name:"estatua arabe",
+    price:280000,
+    category:"lociones",
+    brand:"hombre",
+    image:"imagenes/Lociones caballero/estatua.jpg"
+  },
+  {
+    id:800003,
+    name:"nui club tornasol",
+    price:290000,
+    category:"lociones",
+    brand:"hombre",
+    image:"imagenes/Lociones caballero/nui club tornasol.jpg"
   },
   // LOCIONES MUJER(900000)
   //{
