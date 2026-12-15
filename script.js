@@ -15,7 +15,6 @@ const products = [
     id: 1,
     name: "Base Líquida Atenea 60 ML",
     price: 55000,
-    stock:0,
     category: "maquillaje",
     brand: "atenea",
     image: "imagenes/atenea/BASE LIQUIDA CREAM ATENEA 1ST X 30 ml.png"
@@ -2355,6 +2354,77 @@ function renderProductGallery(product) {
 }
 
 // ==================================================
+// DISEÑO EXCLUSIVO PRODUCTOS AGOTADOS - DUEVE
+// ==================================================
+
+const outOfStockStyles = document.createElement("style");
+
+outOfStockStyles.textContent = `
+  .product-card {
+    position: relative;
+  }
+
+  .product-card.is-out-of-stock .product-img {
+    filter: grayscale(45%) brightness(.82);
+    opacity: .85;
+  }
+
+  .stock-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 3;
+    padding: 8px 13px;
+    border-radius: 30px;
+    background: #292329;
+    color: white;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.18);
+  }
+
+  .product-card.is-out-of-stock {
+    border: 1px solid #edc5d0;
+  }
+
+  .product-card .notify-stock-btn {
+    width: 100%;
+    border: 1px solid #d46a84;
+    background: #fff0f4;
+    color: #bd5874;
+    padding: 11px 8px;
+    border-radius: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .25s;
+  }
+
+  .product-card .notify-stock-btn:hover {
+    background: #d46a84;
+    color: white;
+  }
+`;
+
+document.head.appendChild(outOfStockStyles);
+
+
+// ==================================================
+// AVISAR POR WHATSAPP
+// ==================================================
+
+function notifyStock(product) {
+  const message =
+    `¡Hola! Me interesa el producto ${product.name} de Dueve Makeup. ` +
+    `Quisiera que me avisen cuando vuelva a estar disponible.`;
+
+  const url =
+    `https://wa.me/573001331701?text=${encodeURIComponent(message)}`;
+
+  window.open(url, "_blank", "noopener,noreferrer");
+}
+
+// ==================================================
 // 6. MOSTRAR PRODUCTOS EN EL CATÁLOGO
 // ==================================================
 
@@ -2431,7 +2501,11 @@ const filteredProducts = products.filter(product => {
 
   filteredProducts.forEach(product => {
     const card = document.createElement("article");
-    card.className = "product-card";
+    const isOutOfStock = Number(product.stock ?? 1) <= 0;
+
+card.className = isOutOfStock
+  ? "product-card is-out-of-stock"
+  : "product-card";
 
     const image = document.createElement("img");
 
@@ -2439,6 +2513,15 @@ const filteredProducts = products.filter(product => {
     image.alt = product.name;
     image.loading = "lazy";
     image.src = product.image || "";
+
+    if (isOutOfStock) {
+  const badge = document.createElement("span");
+
+  badge.className = "stock-badge";
+  badge.textContent = "SIN STOCK";
+
+  card.appendChild(badge);
+}
 
     image.onerror = () => {
       image.onerror = null;
@@ -2467,17 +2550,30 @@ const filteredProducts = products.filter(product => {
     addButton.type = "button";
     addButton.className = "btn add-cart-btn";
 
-    addButton.textContent = product.variants?.length
-      ? "Elegir color"
-      : "Añadir al carrito";
+   addButton.textContent = isOutOfStock
+  ? "AVÍSAME CUANDO REGRESE"
+  : product.variants?.length
+    ? "Elegir color"
+    : "Añadir al carrito";
 
-    addButton.addEventListener("click", () => {
-      if (product.variants?.length) {
-        openProductModal(product.id);
-      } else {
-        addToCart(product.id);
-      }
-    });
+if (isOutOfStock) {
+  addButton.classList.add("notify-stock-btn");
+}
+
+  addButton.addEventListener("click", () => {
+
+  if (isOutOfStock) {
+    notifyStock(product);
+    return;
+  }
+
+  if (product.variants?.length) {
+    openProductModal(product.id);
+  } else {
+    addToCart(product.id);
+  }
+
+});
 
     details.append(title, price);
     info.append(details, addButton);
@@ -2658,6 +2754,16 @@ function openProductModal(productId) {
   $("#detailProductPrice").textContent = moneyCOP(product.price);
   $("#detailQuantity").value = 1;
 
+  const detailButton = $("#detailAddButton");
+const quantityInput = $("#detailQuantity");
+const isOutOfStock = Number(product.stock ?? 1) <= 0;
+
+detailButton.textContent = isOutOfStock
+  ? "AVÍSAME CUANDO REGRESE"
+  : "Añadir al carrito";
+
+quantityInput.disabled = isOutOfStock;
+
   renderProductGallery(product);
 
   const variantsContainer = $("#detailVariants");
@@ -2766,6 +2872,12 @@ productModal.addEventListener("click", event => {
 $("#detailAddButton").addEventListener("click", () => {
   if (!selectedDetailProduct) return;
 
+  if (Number(selectedDetailProduct.stock ?? 1) <= 0) {
+  notifyStock(selectedDetailProduct);
+  closeProductModal();
+  return;
+}
+
   if (
     selectedDetailProduct.variants?.length &&
     !selectedDetailVariant
@@ -2809,6 +2921,10 @@ function addToCart(productId, variant = "", quantity = 1) {
     return false;
   }
 
+  if (Number(product.stock ?? 1) <= 0) {
+  alert("Este producto está agotado y no se puede agregar al carrito.");
+  return false;
+}
   // Buscar la variante seleccionada.
   const selectedVariant = product.variants?.find(item => {
     const name = typeof item === "string"
