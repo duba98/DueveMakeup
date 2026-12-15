@@ -1983,9 +1983,7 @@ const products = [
     brand:"ganier",
     image:"imagenes/Garnier/ACONDICIONADOR GARNIER FRUCTIS COCO X 300 ml.png"
   },
-  {
-    id:7000
-  },
+
 
 
   // LOCIONES HOMBRE(800000)
@@ -2003,7 +2001,7 @@ const products = [
     price:290000,
     category:"lociones",
     brand: "hombre",
-    image:"imagenes/Lociones caballero/bestia negra.jpg"
+    image:"imagenes/locionhombre/bestia negra.jpg"
   },
   {
     id:800002,
@@ -2011,7 +2009,7 @@ const products = [
     price:280000,
     category:"lociones",
     brand:"hombre",
-    image:"imagenes/Lociones caballero/estatua.jpg"
+    image:"imagenes/locionhombre/estatua.jpg"
   },
   {
     id:800003,
@@ -2019,7 +2017,7 @@ const products = [
     price:290000,
     category:"lociones",
     brand:"hombre",
-    image:"imagenes/Lociones caballero/nui club tornasol.jpg"
+    image:"imagenes/locionhombre/nui club tornasol.jpg"
   },
   // LOCIONES MUJER(900000)
   //{
