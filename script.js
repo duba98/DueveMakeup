@@ -15,6 +15,7 @@ const products = [
     id: 1,
     name: "Base Líquida Atenea 60 ML",
     price: 55000,
+    stock:0,
     category: "maquillaje",
     brand: "atenea",
     image: "imagenes/atenea/BASE LIQUIDA CREAM ATENEA 1ST X 30 ml.png"
