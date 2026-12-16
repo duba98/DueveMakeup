@@ -2066,14 +2066,51 @@ const products = [
     image:"imagenes/locionhombre/nui club tornasol.jpg"
   },
   // LOCIONES MUJER(900000)
-  //{
-    //id: 900000,
-    //name: "Loción para mujer (completar)",
-    //price: 0,
-    //category: "lociones",
-    //brand: "mujer",
-    //image: "imagenes/sin-imagen.png"
-  //}
+  {
+    id: 900000,
+    name: "Berry on top Give",
+    price: 280000,
+    category: "lociones",
+    brand: "mujer",
+    stock:0,
+    image: "imagenes/Lociones Dama/berry on top give.jpg"
+  },
+  {
+    id:900001,
+    name:"armaf bonbon",
+    price:280000,
+    category:"lociones",
+    brand:"mujer",
+    stock:0,
+    image:"imagenes/Lociones Dama/berry on top give.jpg"
+  },
+  {
+    id:900002,
+    name:"gelato cotton candy",
+    price:280000,
+    category:"lociones",
+    brand:"mujer",
+    stock:1,
+    image:"imagenes/Lociones Dama/gelato.jpg"
+  },
+  {
+    id:900003,
+    name:"armaf yum yum",
+    price:280000,
+    category:"lociones",
+    brand:"mujer",
+    stock:0,
+    image:"imagenes/Lociones Dama/yumyum.jpg"
+  },
+  {
+    id:900004,
+    name:" Zahrah Lilac Dream ",
+    price:280000,
+    category:"lociones",
+    brand:"mujer",
+    stock:0,
+    image:"imagenes/Lociones Dama/zahran.jpg"
+  }
 ];
 
 // ==================================================
