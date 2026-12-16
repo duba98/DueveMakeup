@@ -2081,7 +2081,7 @@ const products = [
     price:310000,
     category:"lociones",
     brand:"mujer",
-    stock:0,
+    stock:1,
     image:"imagenes/Lociones Dama/bonbon.jpg"
   },
   {
@@ -2108,7 +2108,7 @@ const products = [
     price:280000,
     category:"lociones",
     brand:"mujer",
-    stock:0,
+    stock:1,
     image:"imagenes/Lociones Dama/zahran.jpg"
   }
 ];
