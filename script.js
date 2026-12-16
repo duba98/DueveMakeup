@@ -332,7 +332,7 @@ const products = [
   price:15000,
   category:"maquillaje",
   brand:"bloomshell",
-  stock:100,
+  stock:0,
   image:"imagenes/BLOOMSHELL/Brillo hidratante bloom gelee.png"
 },
 {
