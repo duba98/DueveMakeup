@@ -15,7 +15,7 @@
 <body>
 
   <!-- ENCABEZADO -->
-  <header id="inicio">
+  <header>
     <div class="nav-container">
 
       <a href="#" class="logo" aria-label="Dueve Makeup - inicio">
@@ -87,7 +87,7 @@
     </div>
 
     <!-- CATEGORÍAS PARA MÓVIL -->
-    <nav class="mobile-categories" id="mobileCategories" aria-label="Categorías para móvil">
+    <nav class="mobile-categories" aria-label="Categorías para móvil">
 
       <button type="button"
               class="filter-btn active"
@@ -349,40 +349,11 @@
       <button class="btn-checkout"
               id="checkoutButton"
               type="button">
-        Realizar pedido por WhatsApp
+        Finalizar compra con Wompi
       </button>
 
     </div>
   </aside>
-
-
-  <!-- NAVEGACIÓN INFERIOR EXCLUSIVA PARA MÓVILES -->
-  <nav class="mobile-bottom-nav" aria-label="Navegación móvil">
-    <a class="mobile-nav-item is-active" href="#inicio" aria-label="Inicio">
-      <i class="fa-solid fa-house" aria-hidden="true"></i>
-      <span>Inicio</span>
-    </a>
-
-    <a class="mobile-nav-item" href="#mobileCategories" aria-label="Categorías">
-      <i class="fa-solid fa-table-cells" aria-hidden="true"></i>
-      <span>Categorías</span>
-    </a>
-
-    <button class="mobile-nav-item" id="mobileNavSearch" type="button" aria-label="Buscar productos">
-      <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
-      <span>Buscar</span>
-    </button>
-
-    <button class="mobile-nav-item" id="mobileNavCart" type="button" aria-label="Abrir carrito">
-      <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
-      <span>Carrito</span>
-    </button>
-
-    <a class="mobile-nav-item" href="https://wa.me/573043127283" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
-      <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
-      <span>WhatsApp</span>
-    </a>
-  </nav>
 
   <!-- PIE DE PÁGINA -->
   <footer id="contacto">
@@ -428,19 +399,9 @@
 
   </footer>
 
-  <!-- JAVASCRIPT DE LA TIENDA -->
+  <!-- WOMPI Y JAVASCRIPT: CARGAR UNA SOLA VEZ Y AL FINAL -->
+  <script src="https://checkout.wompi.co/widget.js"></script>
   <script src="script.js"></script>
-  <script>
-    // Conectar la navegación inferior móvil con los controles existentes.
-    document.getElementById("mobileNavSearch")?.addEventListener("click", () => {
-      document.getElementById("searchToggle")?.click();
-      document.getElementById("searchInput")?.focus();
-    });
-
-    document.getElementById("mobileNavCart")?.addEventListener("click", () => {
-      document.getElementById("cartButton")?.click();
-    });
-  </script>
 
 </body>
 </html>
