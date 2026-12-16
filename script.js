@@ -2465,7 +2465,7 @@ function notifyStock(product) {
     `Quisiera que me avisen cuando vuelva a estar disponible.`;
 
   const url =
-    `https://wa.me/573001331701?text=${encodeURIComponent(message)}`;
+    `https://wa.me/573043127283?text=${encodeURIComponent(message)}`;
 
   window.open(url, "_blank", "noopener,noreferrer");
 }
@@ -3215,7 +3215,7 @@ document.addEventListener("keydown", event => {
 // 14. PEDIDOS POR WHATSAPP - DUEVE MAKEUP
 // ==================================================
 
-const WHATSAPP_NUMBER = "573001331701";
+const WHATSAPP_NUMBER = "573043127283";
 
 function checkout() {
 
