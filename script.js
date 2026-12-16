@@ -26,6 +26,7 @@ const products = [
     price:45000,
     category: "maquillaje",
     brand: "atenea",
+    stock:100,
     image: "imagenes/atenea/BASE LIQUIDA CREAM ATENEA 1ST X 30 ml.png"
   },
   {
@@ -34,6 +35,7 @@ const products = [
     price: 21000,
     category: "maquillaje",
     brand: "atenea",
+    stock:100,
     image: "imagenes/atenea/GEL FIJADOR DE CEJAS.png"
   },
   {
@@ -42,6 +44,7 @@ const products = [
     price: 32000,
     category: "maquillaje",
     brand: "atenea",
+    stock:100,
     image: "imagenes/atenea/ILUMINADOR ATENEA SUBLIME.png"
   },
   {
@@ -50,6 +53,7 @@ const products = [
     price: 75000,
     category: "maquillaje",
     brand: "atenea",
+    stock:100,
     image: "imagenes/atenea/POLVO SUELTO ATENEA TRASLUCIDO 1ST SCENE X 35 g.png"
   },
   {
@@ -58,6 +62,7 @@ const products = [
     price: 47000,
     category: "maquillaje",
     brand: "atenea",
+    stock:100,
     image: "imagenes/atenea/RUBOR DUO ATENEA PINK CRUSH.png"
   },
 
@@ -68,6 +73,7 @@ const products = [
     price: 16900,
     category: "maquillaje",
     brand: "bloomshell",
+    stock:100,
     image: "imagenes/BLOOMSHELL/Bálsamo de labios bloom honey_.png"
   },
   {
@@ -76,6 +82,7 @@ const products = [
     price: 9900,
     category: "maquillaje",
     brand: "bloomshell",
+    stock:100,
     image: "imagenes/BLOOMSHELL/Beauty blender xl_.png"
   },
   {
@@ -84,6 +91,7 @@ const products = [
     price: 17900,
     category: "maquillaje",
     brand: "bloomshell",
+    stock:100,
   image: "imagenes/BLOOMSHELL/Lip balm bloom latte.png"
   },
 {
@@ -92,6 +100,7 @@ const products = [
   price: 33450,
   category: "maquillaje",
   brand: "bloomshell",
+  stock:100,
   image: "imagenes/BLOOMSHELL/Base cushion %23%E2%80%942-3-4-5-6-7-8.png",
   variants: ["tono #1", "tono #2", "tono #3", "tono #4", "tono #5", "tono #6", "tono #7", "tono #8"]
 },
@@ -100,6 +109,7 @@ const products = [
   price:27900,
   category: "maquillaje",
   brand: "bloomshell",
+  stock:100,
   image: "imagenes/BLOOMSHELL/Bloom bronzer luminoso 2 en 1 %2302.png"
 },
 {
@@ -108,6 +118,7 @@ const products = [
   price:27900,
   category: "maquillaje",
   brand:"bloomshell",
+  stock:100,
   image:"imagenes/BLOOMSHELL/Bloom bronzer matte 2 en 1 %232.png"
 },
 {
@@ -116,6 +127,7 @@ const products = [
   price:23250,
   category:"maquillaje",
   brand:"bloomshell",
+  stock:100,
   image:"imagenes/BLOOMSHELL/Bloom dúo perfect.png"
 },
 {
@@ -124,6 +136,7 @@ const products = [
   price:19500,
   category:"maquillaje",
   brand:"bloonshell",
+  stock:100,
   image:"imagenes/BLOOMSHELL/Bloom dulce duo tint_.png"
 },
 {
@@ -132,6 +145,7 @@ const products = [
   price:16900,
   category:"maquillaje",
   brand:"bloomshell",
+  stock:100,
   image:"imagenes/BLOOMSHELL/Bloom esplendor tono 1.png"
 },
 
@@ -141,6 +155,7 @@ const products = [
   price: 16000,
   category: "maquillaje",
   brand: "bloomshell",
+  stock:100,
 
   image: "imagenes/BLOOMSHELL/Bloom gelei berry.png",
 
@@ -172,6 +187,7 @@ const products = [
   price:16000,
   category:"maquillaje",
   brand:"bloomshell",
+  stock:100,
   image:"imagenes/BLOOMSHELL/Bloom hydra 2 en 1 %231-2-3-4.png",
   variants: ["#1", "#2", "#3", "#4"]
 },
@@ -181,6 +197,7 @@ const products = [
   price:30000,
   category:"maquillaje",
   brand:"bloomshell",
+  stock:100,
   image:"imagenes/BLOOMSHELL/Bloom jelly fusión.png"
 },
 {
@@ -189,6 +206,7 @@ const products = [
   price:21000,
   category:"maquillaje",
   brand:"bloomshell",
+  stock:100,
   image:"imagenes/BLOOMSHELL/Bloom lip kit tono 3_.jpg",
   images: [
     "imagenes/BLOOMSHELL/Bloom lip kit tono 3_.jpg",
@@ -211,6 +229,7 @@ const products = [
   price:24200,
   category:"maquillaje",
   brand:"bloomshell",
+  stock:100,
   image:"imagenes/BLOOMSHELL/BLOOM OIL CONTROl.jpg",
 },
 {
@@ -219,6 +238,7 @@ const products = [
   price:19500,
   category:"maquillaje",
   brand:"bloomshell",
+  stock:100,
   image:"imagenes/BLOOMSHELL/Bloom oil stop_.png"
 },
 {
@@ -227,6 +247,7 @@ const products = [
   price:14000,
   category:"maquillaje",
   brand:"bloomshell",
+  stock:100,
   image:"imagenes/BLOOMSHELL/Bloom pincel perfect_.png"
 },
 {
@@ -235,6 +256,7 @@ const products = [
   price:18000,
   category:"maquillaje",
   brand:"bloomshell",
+  stock:100,
   image:"imagenes/BLOOMSHELL/Bloom rolon xl.png"
 },
 {
@@ -242,6 +264,7 @@ const products = [
   name:"borla bloomshell corazon",
   price:6000,
   category:"maquillaje",
+  stock:100,
   brand:"bloomshell",
 
   image:"imagenes/BLOOMSHELL/Borla Bloomshell corazón_.png",
@@ -255,16 +278,19 @@ const products = [
     {
       name:"borla X1",
       price:6000,
+      stock:100,
       image:"imagenes/BLOOMSHELL/Borla Bloomshell corazón_.png"
     },
     {
       name:"borlas X3",
       price:11500,
+      stock:100,
       image:"imagenes/BLOOMSHELL/Borlas x3 Bloomshell_.png"
     },
     {
       name:"borlas x7",
       price:13800,
+      stock:0,
       image:"imagenes/BLOOMSHELL/Kit borla Bloomshell x7.png"
     }
   ]
@@ -275,6 +301,7 @@ const products = [
   price:15000,
   category:"maquillaje",
   brand:"bloomshell",
+  stock:100,
   image:"imagenes/BLOOMSHELL/Brillo glossy color %232.png",
   variants: [
     {
@@ -305,6 +332,7 @@ const products = [
   price:15000,
   category:"maquillaje",
   brand:"bloomshell",
+  stock:100,
   image:"imagenes/BLOOMSHELL/Brillo hidratante bloom gelee.png"
 },
 {
@@ -312,6 +340,7 @@ const products = [
   name:"brillo labial bloom bombon",
   price:17000,
   category:"bloomshell",
+  stock:100,
   image:"imagenes/BLOOMSHELL/Brillo labial bloom bombon_.jpg"
 },
 {
@@ -320,6 +349,7 @@ const products = [
   price:15000,
   category:"maquillaje",
   brand:"bloomshell",
+  stock:100,
 
   image:"imagenes/BLOOMSHELL/Brillo labial podwer kiss %231 flower.png",
 
@@ -331,14 +361,17 @@ const products = [
   variants: [
     {
       name:"#1 flower",
+      stock:100,
       image:"imagenes/BLOOMSHELL/Brillo labial podwer kiss %231 flower.png"
     },
     {
       name:"#2 rose",
+      stock:100,
       image:"imagenes/BLOOMSHELL/Brillo labial podwer kiss %232 rose.png"
     },
     {
       name:"#3 mocha",
+      stock:100,
       image:"imagenes/BLOOMSHELL/Brillo labial podwer kiss %233 mocha_.png"
     }
   ]
@@ -349,6 +382,7 @@ const products = [
   price:14800,
   category:"maquillaje",
   brand:"bloomshell",
+  stock:100,
   image:"imagenes/BLOOMSHELL/Brillo mágico bloom crush_.png"
 },
 {
@@ -357,6 +391,7 @@ const products = [
   price:21500,
   category:"maquillaje",
   brand:"bloomshell",
+  stock:100,
   image:"imagenes/BLOOMSHELL/BRILLO POKET KISS.jpg"
 },
 {
@@ -365,6 +400,7 @@ const products = [
   price:13000,
   category:"maquillaje",
   brand:"bloomshell",
+  stock:100,
   image:"imagenes/BLOOMSHELL/Bya bya brillo espejo.png"
 },
 {
@@ -373,6 +409,7 @@ const products = [
   price:27000,
   category:"maquillaje",
   brand:"bloomshell",
+  stock:100,
   image:"imagenes/BLOOMSHELL/Cera en barra Bloomshell_.png"
 },
 {
@@ -381,6 +418,7 @@ const products = [
   price:12000,
   category:"maquillaje",
   brand:"bloomshell",
+  stock:100,
   image:"imagenes/BLOOMSHELL/Cinta levanta busto Bloomshell_.png"
 },
 {
@@ -389,6 +427,7 @@ const products = [
   price:27000,
   category:"maquillaje",
   brand:"bloomshell",
+  stock:100,
 
   image:"imagenes/BLOOMSHELL/Contorno en barra bloom define %231 contour.png",
   
@@ -401,14 +440,17 @@ const products = [
   variants: [
     {
       name:"#1 ",
+      stock:100,
       image:"imagenes/BLOOMSHELL/Contorno en barra bloom define %231 contour.png"
     },
     {
       name:"#3 dark",
+      stock:100,
       image:"imagenes/BLOOMSHELL/Contorno en barra bloom define %233 dark.png"
     },
     {
       name:"bronzy",
+      stock:100,
       image:"imagenes/BLOOMSHELL/Contorno en barra define bronzy_.png"
     }
   ]
@@ -419,6 +461,7 @@ const products = [
   price:55500,
   category:"maquillaje",
   brand:"bloomshell",
+  stock:100,
 
   image:"imagenes/BLOOMSHELL/Crema bloom repair _.png",
 
@@ -430,10 +473,12 @@ const products = [
   variants:[
     {
       name:"bloom repair",
+      stock:100,
       image:"imagenes/BLOOMSHELL/Crema bloom repair _.png"
     },
     {
       name:"bloom essential",
+      stock:0,
       image:"imagenes/BLOOMSHELL/Crema en gel bloom essential.png"
     }
   ]
