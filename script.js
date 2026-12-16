@@ -2082,7 +2082,7 @@ const products = [
     category:"lociones",
     brand:"mujer",
     stock:0,
-    image:"imagenes/Lociones Dama/berry on top give.jpg"
+    image:"imagenes/Lociones Dama/bonbon.jpg"
   },
   {
     id:900002,
