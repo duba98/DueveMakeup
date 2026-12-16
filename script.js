@@ -2078,7 +2078,7 @@ const products = [
   {
     id:900001,
     name:"armaf bonbon",
-    price:280000,
+    price:310000,
     category:"lociones",
     brand:"mujer",
     stock:0,
