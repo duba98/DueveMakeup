@@ -237,11 +237,6 @@ header {
     padding: 12px 15px;
 }
 
-@media (max-width: 600px) {
-    #searchInput.active {
-        width: 160px;
-    }
-}
 
 /* ==================================================
    5. CATÁLOGO Y PRODUCTOS
