@@ -1664,7 +1664,7 @@ const products = [
     "imagenes/Lula/ACEITE PARA LABIOS LULA TONO 5.png"
   ],
 
-  variant:[
+  variants:[
     {
       name:"tono #1",
       image:"imagenes/Lula/ACEITE PARA LABIOS LULA TONO 1.png"
@@ -1687,10 +1687,156 @@ const products = [
     }
   ]
 },
-  //{
-    //id:8001,
-    //name:"polvo desmaquillante"
-  //},
+
+  {
+    id:8001,
+    name:"polvo desmaquillante",
+    price:0,
+    category:"maquillaje",
+    brand:"lula",
+    image:"imagenes/Lula/BALSAMO DESMAQUILLANTE LULA X 80 g_.png"
+  },
+
+  {
+    id:8002,
+    name:"balsamo labial en gel",
+    categoy:"maquillaje",
+    brand:"lula",
+    image:"imagenes/Lula/BALSAMO LABIAL EN GEL LULA TONO 01.png",
+
+    images:[
+      "imagenes/Lula/BALSAMO LABIAL EN GEL LULA TONO 01.png",
+      "imagenes/Lula/BALSAMO LABIAL EN GEL LULA TONO 02.png",
+      "imagenes/Lula/BALSAMO LABIAL EN GEL LULA TONO 03.png",
+      "imagenes/Lula/BALSAMO LABIAL EN GEL LULA TONO 04.png"
+    ],
+
+    variants:[
+      {
+        name:"tono #1",
+        image:"imagenes/Lula/BALSAMO LABIAL EN GEL LULA TONO 01.png"
+      },
+      {
+        name:"tono #2",
+        image:"imagenes/Lula/BALSAMO LABIAL EN GEL LULA TONO 02.png"
+      },
+      {
+        name:"tono #3",
+        image:"imagenes/Lula/BALSAMO LABIAL EN GEL LULA TONO 03.png"
+      },
+      {
+        name:"tono #4",
+        image:"imagenes/Lula/BALSAMO LABIAL EN GEL LULA TONO 04.png"
+      }
+    ]
+  },
+
+  {
+    id:8003,
+    name:"balsamo para labios",
+    price:0,
+    category:"maquillaje",
+    brand:"lula",
+    image:"imagenes/Lula/BALSAMO PARA LABIOS LULA FRUTOS DEL BOSQUE.png",
+
+    images:[
+      "imagenes/Lula/BALSAMO PARA LABIOS LULA FRUTOS DEL BOSQUE.png",
+      "imagenes/Lula/BÁLSAMO PARA LABIOS LULA MELÓN_.png",
+      "imagenes/Lula/BALSAMO PARA LABIOS LULA PLAYA.png",
+    ],
+
+    VARIANTS:[
+      {
+        name:"frutos del bosque",
+        image:"imagenes/Lula/BALSAMO PARA LABIOS LULA FRUTOS DEL BOSQUE.png"
+      },
+      {
+        name:"melón",
+        image:"imagenes/Lula/BÁLSAMO PARA LABIOS LULA MELÓN_.png"
+      },
+      {
+        name:"playa",
+        image:"imagenes/Lula/BALSAMO PARA LABIOS LULA PLAYA.png"
+      }
+    ]
+  },
+
+  {
+    id:8004,
+    name:"barra facial hidratante con acido hialuronico ",
+    price:0,
+    sotck:1,
+    category:"maquillaje",
+    brand:"lula",
+    image:"imagenes/Lula/BARRA FACIAL HIDRATANTE CON ACIDO HIALURONICO LULA X 45 g_.png"
+  },
+
+  {
+    id:8005,
+    name:"barra facial hidratante con pepino",
+    price:0,
+    stock:1,
+    category:"maquillaje",
+    brand:"lula",
+    image:"imagenes/Lula/BARRA FACIAL HIDRATANTE CON PEPINO LULA X 45 g.png"
+  },
+
+  {
+    id:8006,
+    name:"barra facial hidratante con rosas",
+    price:0,
+    stock:1,
+    category:"maquillaje",
+    brand:"lula",
+    image:"imagenes/Lula/BARRA FACIAL HIDRATANTE CON ROSAS LULA X 45 g.png"
+  },
+
+  {
+    id:8007,
+    name:"base liquida lula",
+    price:0,
+    stock:1,
+    category:"maquillaje",
+    brand:"lula",
+    image:"c:imagenes/Lula/BASE LIQUIDA TONO 1.png",
+
+    images:[
+      "imagenes/Lula/BASE LIQUIDA TONO 1.png",
+      "imagenes/Lula/BASE LIQUIDA TONO 2_.png",
+      "imagenes/Lula/BASE LIQUIDA TONO 3.png",
+      "imagenes/Lula/BASE LIQUIDA TONO 4.png",
+      "imagenes/Lula/BASE LIQUIDA TONO 5.png",
+      "imagenes/Lula/BASE LIQUIDA TONO 6.png",
+    ],
+
+    variants:[
+      {
+        name:"tono #1",
+        image:"imagenes/Lula/BASE LIQUIDA TONO 1.png"
+      },
+      {
+        name:"tono #2",
+        image:"imagenes/Lula/BASE LIQUIDA TONO 2.png"
+      },
+      {
+        name:"tono #3",
+        image:"imagenes/Lula/BASE LIQUIDA TONO 3.png"
+      },
+      {
+        name:"tono #4",
+        image:"imagenes/Lula/BASE LIQUIDA TONO 4.png"
+      },
+      {
+        name:"tono #5",
+        image:"imagenes/Lula/BASE LIQUIDA TONO 5.png"
+      },
+      {
+        name:"tono #6",
+        image:"imagenes/Lula/BASE LIQUIDA TONO 6.png"
+      }
+    ]
+  },
+
   //maquillaje majikal
   {id:9000,
   name:"polvo suelto cuatro tonos",
@@ -2601,7 +2747,7 @@ card.className = isOutOfStock
   const badge = document.createElement("span");
 
   badge.className = "stock-badge";
-  badge.textContent = "SIN STOCK";
+  badge.textContent = "AGOTADO";
 
   card.appendChild(badge);
 }
