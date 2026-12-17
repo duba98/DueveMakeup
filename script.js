@@ -1841,7 +1841,84 @@ const products = [
       }
     ]
   },
-  //ShineHair
+  {
+    id:8008,
+    name:"brillo labial lula",
+    price:0,
+    stock:1,
+    category:"maquillaje",
+    brand:"lula",
+    image:"imagenes/Lula/BRILLO LABIAL LULA TONO 1.png",
+
+    images:[
+      "imagenes/Lula/BRILLO LABIAL LULA TONO 1.png",
+      "imagenes/Lula/BRILLO LABIAL LULA TONO 2.png",
+      "imagenes/Lula/BRILLO LABIAL LULA TONO 3.png",
+      "imagenes/Lula/BRILLO LABIAL LULA TONO 4_.png",
+      "imagenes/Lula/BRILLO LABIAL LULA TONO 05_.png",
+      "imagenes/Lula/BRILLO LABIAL LULA TONO 06.png"
+    ],
+
+    variants:[
+      {
+        name:"tono #1",
+        image:"imagenes/Lula/BRILLO LABIAL LULA TONO 1.png"
+      },
+      {
+        name:"tono #2",
+        image:"imagenes/Lula/BRILLO LABIAL LULA TONO 2.png"
+      },
+      {
+        name:"tono #3",
+        image:"imagenes/Lula/BRILLO LABIAL LULA TONO 3.png"
+      },
+      {
+        name:"tono #4",
+        image:"imagenes/Lula/BRILLO LABIAL LULA TONO 4_.png"
+      },
+      {
+        name:"tono #5",
+        image:"imagenes/Lula/BRILLO LABIAL LULA TONO 05_.png"
+      },
+      {
+        name:"tono #6",
+        image:"imagenes/Lula/BRILLO LABIAL LULA TONO 06.png"
+      }
+    ]
+  },
+  {
+    id:8009,
+    name:"contorno compacto lula",
+    price:0,
+    category:"maquillaje",
+    brand:"lula",
+    image:"imagenes/Lula/CONTORNO COMPACTO LULA TONO 01.png",
+
+    images:[
+      "imagenes/Lula/CONTORNO COMPACTO LULA TONO 01.png",
+      "imagenes/Lula/CONTORNO COMPACTO LULATONO 02.png",
+      "imagenes/Lula/CONTORNO COMPACTO LULA TONO 4.png"
+    ],
+
+    variants:[
+      {
+        name:"tono #1",
+        image:"imagenes/Lula/CONTORNO COMPACTO LULA TONO 01.png"
+      },
+      {
+        name:"tono #2",
+        image:"imagenes/Lula/CONTORNO COMPACTO LULATONO 02.png"
+      },
+      {
+        name:"tono #3",
+        image:"imagenes/lula/CONTORNO COMPACTO LULATONO 3.png",
+      },
+      {
+        name:"tono #4",
+        image:"imagenes/Lula/CONTORNO COMPACTO LULA TONO 4.png"
+      }
+    ]
+  },
 
   //maquillaje majikal
   {id:9000,
