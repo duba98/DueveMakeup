@@ -1745,7 +1745,7 @@ const products = [
       "imagenes/Lula/BALSAMO PARA LABIOS LULA PLAYA.png",
     ],
 
-    VARIANTS:[
+    variants:[
       {
         name:"frutos del bosque",
         image:"imagenes/Lula/BALSAMO PARA LABIOS LULA FRUTOS DEL BOSQUE.png"
@@ -1816,7 +1816,7 @@ const products = [
       },
       {
         name:"tono #2",
-        image:"imagenes/Lula/BASE LIQUIDA TONO 2.png"
+        image:"imagenes/Lula/BASE LIQUIDA TONO 2_.png"
       },
       {
         name:"tono #3",
