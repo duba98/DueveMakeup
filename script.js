@@ -1652,6 +1652,7 @@ const products = [
   {id:8000,
   name:"aceite para labios lula ",
   price:17000,
+  stock:0,
   category:"maquillaje",
   brand:"lula",
   image:"imagenes/Lula/ACEITE PARA LABIOS LULA TONO 1.png",
@@ -1692,6 +1693,7 @@ const products = [
     id:8001,
     name:"polvo desmaquillante",
     price:0,
+    stock:1,
     category:"maquillaje",
     brand:"lula",
     image:"imagenes/Lula/BALSAMO DESMAQUILLANTE LULA X 80 g_.png"
@@ -1700,6 +1702,8 @@ const products = [
   {
     id:8002,
     name:"balsamo labial en gel",
+    price:0,
+    stock:1,
     categoy:"maquillaje",
     brand:"lula",
     image:"imagenes/Lula/BALSAMO LABIAL EN GEL LULA TONO 01.png",
@@ -1735,6 +1739,7 @@ const products = [
     id:8003,
     name:"balsamo para labios",
     price:0,
+    stock:1,
     category:"maquillaje",
     brand:"lula",
     image:"imagenes/Lula/BALSAMO PARA LABIOS LULA FRUTOS DEL BOSQUE.png",
