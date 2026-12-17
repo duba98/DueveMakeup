@@ -1704,7 +1704,7 @@ const products = [
     name:"balsamo labial en gel",
     price:0,
     stock:1,
-    categoy:"maquillaje",
+    category:"maquillaje",
     brand:"lula",
     image:"imagenes/Lula/BALSAMO LABIAL EN GEL LULA TONO 01.png",
 
