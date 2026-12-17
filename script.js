@@ -1853,7 +1853,7 @@ const products = [
     images:[
       "imagenes/Lula/BRILLO LABIAL LULA TONO 1.png",
       "imagenes/Lula/BRILLO LABIAL LULA TONO 2.png",
-      "imagenes/Lula/BRILLO LABIAL LULA TONO 3.png",
+      "imagenes/Lula/BRILLO LABIAL TONO 3.png",
       "imagenes/Lula/BRILLO LABIAL LULA TONO 4_.png",
       "imagenes/Lula/BRILLO LABIAL LULA TONO 05_.png",
       "imagenes/Lula/BRILLO LABIAL LULA TONO 06.png"
@@ -1870,7 +1870,7 @@ const products = [
       },
       {
         name:"tono #3",
-        image:"imagenes/Lula/BRILLO LABIAL LULA TONO 3.png"
+        image:"imagenes/Lula/BRILLO LABIAL TONO 3.png"
       },
       {
         name:"tono #4",
