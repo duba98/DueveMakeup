@@ -1798,7 +1798,7 @@ const products = [
     stock:1,
     category:"maquillaje",
     brand:"lula",
-    image:"c:imagenes/Lula/BASE LIQUIDA TONO 1.png",
+    image:"imagenes/Lula/BASE LIQUIDA TONO 1.png",
 
     images:[
       "imagenes/Lula/BASE LIQUIDA TONO 1.png",
