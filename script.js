@@ -1897,7 +1897,7 @@ const products = [
     images:[
       "imagenes/Lula/CONTORNO COMPACTO LULA TONO 01.png",
       "imagenes/Lula/CONTORNO COMPACTO LULATONO 02.png",
-      "imagenes/lula/CONTORNO COMPACTO LULA TONO 3.jpg",
+      "imagenes/Lula/CONTORNO COMPACTO LULA TONO 3.jpg",
       "imagenes/Lula/CONTORNO COMPACTO LULA TONO 4.png"
     ],
 
@@ -1912,7 +1912,7 @@ const products = [
       },
       {
         name:"tono #3",
-        image:"imagenes/lula/CONTORNO COMPACTO LULA TONO 3.jpg",
+        image:"imagenes/Lula/CONTORNO COMPACTO LULA TONO 3.jpg",
       },
       {
         name:"tono #4",
