@@ -1841,6 +1841,7 @@ const products = [
       }
     ]
   },
+  //ShineHair
 
   //maquillaje majikal
   {id:9000,
