@@ -1712,7 +1712,7 @@ const products = [
       "imagenes/Lula/BALSAMO LABIAL EN GEL LULA TONO 01.png",
       "imagenes/Lula/BALSAMO LABIAL EN GEL LULA TONO 02.png",
       "imagenes/Lula/BALSAMO LABIAL EN GEL LULA TONO 03.png",
-      "imagenes/Lula/BALSAMO LABIAL EN GEL LULA TONO 04.png"
+      "imagenes/Lula/BALSAMO LABIAL EN GEL LULA TONO 4.png"
     ],
 
     variants:[
@@ -1730,7 +1730,7 @@ const products = [
       },
       {
         name:"tono #4",
-        image:"imagenes/Lula/BALSAMO LABIAL EN GEL LULA TONO 04.png"
+        image:"imagenes/Lula/BALSAMO LABIAL EN GEL LULA TONO 4.png"
       }
     ]
   },
