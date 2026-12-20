@@ -2291,6 +2291,7 @@ const products = [
     id:800003,
     name:"nui club tornasol",
     price:290000,
+    stock:0,
     category:"lociones",
     brand:"hombre",
     image:"imagenes/locionhombre/nui club tornasol.jpg"
