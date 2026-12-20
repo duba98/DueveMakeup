@@ -2267,6 +2267,7 @@ const products = [
     id: 800000,
     name: "Asad Lattafa",
     price: 280000,
+    stock:0,
     category: "lociones",
     brand: "hombre",
     image: "imagenes/locionhombre/asad-lattafa.png"
