@@ -3484,7 +3484,7 @@ document.addEventListener("keydown", event => {
 // 14. PEDIDOS POR WHATSAPP - DUEVE MAKEUP
 // ==================================================
 
-const WHATSAPP_NUMBER = "573043127283";
+const WHATSAPP_NUMBER = "573045818202";
 
 function checkout() {
 
