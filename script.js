@@ -2734,7 +2734,7 @@ function notifyStock(product) {
     `Quisiera que me avisen cuando vuelva a estar disponible.`;
 
   const url =
-    `https://wa.me/573043127283?text=${encodeURIComponent(message)}`;
+    `https://wa.me/573045818202?text=${encodeURIComponent(message)}`;
 
   window.open(url, "_blank", "noopener,noreferrer");
 }
