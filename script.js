@@ -2274,7 +2274,7 @@ const products = [
   },
   {
     id:800001,
-    name:"bestia negra nui club",
+    name:"negra club de nui intense man",
     price:290000,
     category:"lociones",
     brand: "hombre",
@@ -2290,7 +2290,7 @@ const products = [
   },
   {
     id:800003,
-    name:"nui club tornasol",
+    name:"club de nui bling",
     price:290000,
     stock:0,
     category:"lociones",
