@@ -2274,7 +2274,7 @@ const products = [
   },
   {
     id:800001,
-    name:"negra club de nui intense man",
+    name:"club de nui intense man",
     price:290000,
     category:"lociones",
     brand: "hombre",
