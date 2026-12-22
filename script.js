@@ -2282,7 +2282,7 @@ const products = [
   },
   {
     id:800002,
-    name:"estatua arabe",
+    name:"His CONFESSION lattafa",
     price:280000,
     category:"lociones",
     brand:"hombre",
